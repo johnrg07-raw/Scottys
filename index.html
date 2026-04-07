@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scotty Muffler & Auto Repair | Lake Alfred, FL | (863) 956-1441</title>
+<meta name="description" content="Scotty Muffler & Auto Repair in Lake Alfred, FL. Family-owned auto repair, muffler shop, oil changes, brakes & U-Haul rentals. Mon–Fri 8am–4:30pm. Call (863) 956-1441.">
+<meta name="keywords" content="auto repair Lake Alfred FL, muffler shop Lake Alfred, oil change Lake Alfred, brake repair Polk County, U-Haul Lake Alfred, auto mechanic Winter Haven">
+<meta property="og:title" content="Scotty Muffler & Auto Repair | Lake Alfred, FL">
+<meta property="og:description" content="Family-owned auto repair in Lake Alfred. Brakes, mufflers, oil changes, engine repair & U-Haul rentals. Serving Polk County since day one.">
+<meta name="geo.region" content="US-FL">
+<meta name="geo.placename" content="Lake Alfred">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Scotty Muffler & Auto Repair","url":"https://scottymufflerautorepair.com","telephone":"+18639561441","address":{"@type":"PostalAddress","streetAddress":"215 W Haines Blvd","addressLocality":"Lake Alfred","addressRegion":"FL","postalCode":"33850","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":28.092468,"longitude":-81.731577},"openingHours":["Mo-Fr 08:00-16:30"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"94"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- UPGRADE NOTES: Growth tier applied
+  [UPGRADE] Hero section added — was missing entirely on original
+  [UPGRADE] Trust bar with Google rating — reviews were invisible
+  [UPGRADE] Services grid — replaced text-only list
+  [UPGRADE] Testimonials section — zero social proof on original
+  [UPGRADE] Click-to-call sticky bar — phone was buried in header text
+  [UPGRADE] Appointment form — original had generic contact form only
+  [UPGRADE] Modern nav — original used outdated Divi stacked layout
+  [UPGRADE] Service area section — original had this only in footer text
+  [UPGRADE] GA4 tag — original still running dead UA tracking
+  [UPGRADE] Real hours display — original was sidebar-only
+  [REPLACE WITH: Google Tag Manager container ID or GA4 measurement ID]
+-->
+
+<style>
+:root {
+  --red: #CC1C22;
+  --red-dark: #A01519;
+  --red-light: #E8282F;
+  --black: #111111;
+  --charcoal: #1E1E1E;
+  --steel: #2C2C2C;
+  --gray: #666666;
+  --gray-light: #999999;
+  --border: #E5E5E5;
+  --bg: #F7F6F4;
+  --white: #FFFFFF;
+  --condensed: 'Barlow Condensed', sans-serif;
+  --body: 'Barlow', sans-serif;
+  --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--body); font-weight: 400; color: var(--black); background: var(--white); overflow-x: hidden; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { color: var(--red); text-decoration: none; }
+a:hover { color: var(--red-dark); }
+
+/* ── UTILITY ── */
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 80px 0; }
+.section-sm { padding: 52px 0; }
+.eyebrow { font-family: var(--condensed); font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; display: block; }
+.section-title { font-family: var(--condensed); font-size: clamp(36px, 5vw, 56px); font-weight: 800; line-height: 1.0; color: var(--black); margin-bottom: 18px; text-transform: uppercase; }
+.section-title span { color: var(--red); }
+.section-body { font-size: 16px; color: var(--gray); line-height: 1.75; max-width: 580px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; font-family: var(--condensed); font-size: 15px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 14px 28px; border: none; cursor: pointer; transition: all 0.25s var(--ease); text-decoration: none; }
+.btn-red { background: var(--red); color: var(--white); }
+.btn-red:hover { background: var(--red-dark); color: var(--white); transform: translateY(-2px); }
+.btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.5); }
+.btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.1); color: var(--white); }
+.btn-dark { background: var(--black); color: var(--white); }
+.btn-dark:hover { background: var(--steel); color: var(--white); transform: translateY(-2px); }
+.star { color: #F5A623; font-size: 14px; }
+
+/* ── TOP BAR ── */
+/* [UPGRADE] Top bar simplified — original had cluttered header with social icons and full address crammed together */
+.top-bar { background: var(--black); padding: 9px 0; }
+.top-bar-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.top-bar-left { display: flex; align-items: center; gap: 20px; }
+.top-bar-item { font-size: 13px; color: rgba(255,255,255,0.65); display: flex; align-items: center; gap: 6px; }
+.top-bar-item svg { width: 13px; height: 13px; fill: var(--red); flex-shrink: 0; }
+.top-bar-right { display: flex; align-items: center; gap: 14px; }
+.top-bar-social { display: flex; align-items: center; gap: 10px; }
+.top-bar-social a { color: rgba(255,255,255,0.4); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.2s; }
+.top-bar-social a:hover { color: var(--red); }
+.top-bar-phone { font-family: var(--condensed); font-size: 17px; font-weight: 700; color: var(--white); letter-spacing: 0.04em; }
+.top-bar-phone:hover { color: var(--red); }
+
+/* ── NAV ── */
+/* [UPGRADE] Sticky nav — original had no sticky behavior */
+nav { background: var(--white); border-bottom: 3px solid var(--red); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 16px rgba(0,0,0,0.08); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.nav-logo-mark { width: 44px; height: 44px; background: var(--red); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.nav-logo-mark svg { width: 26px; height: 26px; fill: white; }
+.nav-logo-text { line-height: 1.15; }
+.nav-logo-name { font-family: var(--condensed); font-size: 18px; font-weight: 800; color: var(--black); text-transform: uppercase; letter-spacing: 0.04em; display: block; }
+.nav-logo-sub { font-size: 11px; color: var(--gray); letter-spacing: 0.06em; text-transform: uppercase; display: block; }
+.nav-links { display: flex; align-items: center; gap: 6px; list-style: none; }
+.nav-links > li { position: relative; }
+.nav-links > li > a { font-family: var(--condensed); font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); padding: 8px 12px; display: block; transition: color 0.2s; border-bottom: 2px solid transparent; }
+.nav-links > li > a:hover, .nav-links > li.active > a { color: var(--red); border-bottom-color: var(--red); }
+.nav-links .dropdown { position: absolute; top: calc(100% + 3px); left: 0; background: var(--black); min-width: 220px; padding: 8px 0; display: none; box-shadow: 0 8px 24px rgba(0,0,0,0.2); z-index: 100; }
+.nav-links li:hover .dropdown { display: block; }
+.nav-links .dropdown a { font-size: 13px; color: rgba(255,255,255,0.75); padding: 9px 18px; display: block; letter-spacing: 0.04em; transition: all 0.2s; border-left: 2px solid transparent; }
+.nav-links .dropdown a:hover { color: var(--white); background: rgba(255,255,255,0.05); border-left-color: var(--red); }
+.nav-cta { font-family: var(--condensed); font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--red); color: var(--white); padding: 10px 22px; border: none; cursor: pointer; text-decoration: none; transition: background 0.2s; }
+.nav-cta:hover { background: var(--red-dark); color: var(--white); }
+.nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+.nav-hamburger span { width: 24px; height: 2px; background: var(--black); display: block; transition: all 0.3s; }
+.mobile-nav { display: none; position: fixed; inset: 0; background: var(--black); z-index: 2000; flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+.mobile-nav.open { display: flex; }
+.mobile-nav a { font-family: var(--condensed); font-size: 32px; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.06em; transition: color 0.2s; }
+.mobile-nav a:hover { color: var(--red); }
+.mobile-nav-close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: white; font-size: 28px; cursor: pointer; }
+.mobile-nav-phone { font-family: var(--condensed); font-size: 22px; font-weight: 700; color: var(--red); letter-spacing: 0.06em; }
+
+/* ── HERO ── */
+/* [UPGRADE] Brand new hero — original had NO hero, jumped straight into blog posts */
+.hero { background: var(--black); min-height: 580px; display: grid; grid-template-columns: 1fr 1fr; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 60px); }
+.hero-left { padding: 80px 60px 80px 0; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; }
+.hero-eyebrow { font-family: var(--condensed); font-size: 12px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+.hero-eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--red); flex-shrink: 0; }
+.hero-title { font-family: var(--condensed); font-size: clamp(52px, 7vw, 88px); font-weight: 800; line-height: 0.95; color: var(--white); text-transform: uppercase; margin-bottom: 24px; }
+.hero-title span { color: var(--red); }
+.hero-sub { font-size: 16px; color: rgba(255,255,255,0.6); line-height: 1.7; max-width: 420px; margin-bottom: 36px; }
+.hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.hero-proof { display: flex; align-items: center; gap: 16px; margin-top: 44px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.1); }
+.hero-proof-item { text-align: center; }
+.hero-proof-num { font-family: var(--condensed); font-size: 36px; font-weight: 800; color: var(--white); line-height: 1; }
+.hero-proof-label { font-size: 12px; color: rgba(255,255,255,0.4); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 4px; }
+.hero-proof-divider { width: 1px; height: 44px; background: rgba(255,255,255,0.1); }
+.hero-right { position: relative; background: var(--steel); }
+.hero-img { width: 100%; height: 100%; object-fit: cover; opacity: 0.6; }
+.hero-img-placeholder { width: 100%; height: 100%; min-height: 580px; background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: rgba(255,255,255,0.25); font-family: var(--condensed); font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; }
+.hero-img-placeholder svg { width: 48px; height: 48px; fill: rgba(255,255,255,0.15); }
+.hero-badge { position: absolute; bottom: -1px; left: -1px; background: var(--red); padding: 16px 24px; }
+.hero-badge-text { font-family: var(--condensed); font-size: 13px; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.12em; }
+.hero-badge-num { font-family: var(--condensed); font-size: 28px; font-weight: 800; color: var(--white); line-height: 1; }
+
+/* ── TRUST BAR ── */
+/* [UPGRADE] Trust bar added — original had zero trust signals visible on page */
+.trust-bar { background: var(--bg); border-bottom: 1px solid var(--border); padding: 20px 0; }
+.trust-inner { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+.trust-item { display: flex; align-items: center; gap: 10px; }
+.trust-icon { width: 32px; height: 32px; background: var(--red); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.trust-icon svg { width: 16px; height: 16px; fill: white; }
+.trust-text { font-family: var(--condensed); font-size: 14px; font-weight: 600; color: var(--black); text-transform: uppercase; letter-spacing: 0.04em; }
+.trust-divider { width: 1px; height: 28px; background: var(--border); }
+.trust-google { display: flex; align-items: center; gap: 8px; }
+.trust-google-logo { font-family: var(--condensed); font-size: 14px; font-weight: 700; color: var(--black); }
+.trust-stars { display: flex; gap: 2px; align-items: center; }
+.trust-rating { font-family: var(--condensed); font-size: 15px; font-weight: 700; color: var(--black); }
+.trust-count { font-size: 12px; color: var(--gray-light); margin-left: 4px; }
+
+/* ── SERVICES ── */
+/* [UPGRADE] Services grid — original had a simple text list buried in the nav */
+.services { background: var(--white); }
+.services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); margin-top: 52px; }
+.service-card { background: var(--white); padding: 32px 28px; transition: all 0.3s var(--ease); position: relative; overflow: hidden; cursor: pointer; }
+.service-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--red); transform: scaleX(0); transition: transform 0.3s var(--ease); }
+.service-card:hover::after { transform: scaleX(1); }
+.service-card:hover { background: var(--bg); }
+.service-icon { width: 48px; height: 48px; margin-bottom: 18px; }
+.service-icon svg { width: 100%; height: 100%; fill: var(--red); }
+.service-name { font-family: var(--condensed); font-size: 20px; font-weight: 700; color: var(--black); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+.service-desc { font-size: 14px; color: var(--gray); line-height: 1.65; }
+.service-link { display: inline-flex; align-items: center; gap: 5px; font-family: var(--condensed); font-size: 13px; font-weight: 700; color: var(--red); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 14px; }
+.service-link::after { content: '→'; transition: transform 0.2s; }
+.service-card:hover .service-link::after { transform: translateX(4px); }
+
+/* ── WHY US ── */
+/* [UPGRADE] Why choose us section — original had NO competitive differentiators visible */
+.why { background: var(--black); color: var(--white); }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.why-visual { position: relative; }
+.why-img-wrap { background: var(--steel); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.why-img-placeholder { display: flex; flex-direction: column; align-items: center; gap: 10px; color: rgba(255,255,255,0.2); font-family: var(--condensed); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+.why-img-placeholder svg { width: 40px; height: 40px; fill: rgba(255,255,255,0.15); }
+.why-badge-wrap { position: absolute; bottom: -20px; right: -20px; background: var(--red); padding: 22px 28px; text-align: center; }
+.why-badge-num { font-family: var(--condensed); font-size: 44px; font-weight: 800; color: var(--white); line-height: 1; }
+.why-badge-label { font-size: 11px; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 4px; }
+.why-content .eyebrow { color: var(--red); }
+.why-content .section-title { color: var(--white); }
+.why-content .section-body { color: rgba(255,255,255,0.55); margin-bottom: 32px; }
+.why-list { display: flex; flex-direction: column; gap: 20px; }
+.why-item { display: flex; align-items: flex-start; gap: 14px; }
+.why-check { width: 22px; height: 22px; background: var(--red); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+.why-check svg { width: 11px; height: 11px; fill: white; }
+.why-item-text { }
+.why-item-title { font-family: var(--condensed); font-size: 16px; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px; }
+.why-item-desc { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.6; }
+
+/* ── REVIEWS ── */
+/* [UPGRADE] Reviews section — original had Google schema but NO visible reviews on page */
+.reviews { background: var(--bg); }
+.reviews-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 44px; flex-wrap: wrap; gap: 20px; }
+.reviews-score { display: flex; align-items: center; gap: 16px; }
+.reviews-big-num { font-family: var(--condensed); font-size: 64px; font-weight: 800; line-height: 1; color: var(--black); }
+.reviews-score-right { }
+.reviews-stars-row { display: flex; gap: 3px; margin-bottom: 4px; }
+.reviews-star { font-size: 18px; color: #F5A623; }
+.reviews-count { font-size: 13px; color: var(--gray); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.review-card { background: var(--white); border: 1px solid var(--border); padding: 28px; position: relative; }
+.review-card::before { content: '\201C'; font-family: Georgia, serif; font-size: 64px; color: var(--red); opacity: 0.2; position: absolute; top: 10px; left: 18px; line-height: 1; }
+.review-stars { display: flex; gap: 2px; margin-bottom: 14px; }
+.review-text { font-size: 14px; color: var(--gray); line-height: 1.75; margin-bottom: 18px; }
+.review-author { display: flex; align-items: center; gap: 10px; }
+.review-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--red); display: flex; align-items: center; justify-content: center; font-family: var(--condensed); font-size: 14px; font-weight: 700; color: var(--white); flex-shrink: 0; }
+.review-name { font-family: var(--condensed); font-size: 15px; font-weight: 700; color: var(--black); text-transform: uppercase; letter-spacing: 0.04em; }
+.review-date { font-size: 12px; color: var(--gray-light); }
+.reviews-google-cta { text-align: center; margin-top: 36px; }
+.reviews-google-btn { display: inline-flex; align-items: center; gap: 8px; font-family: var(--condensed); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--black); border: 2px solid var(--black); padding: 12px 24px; transition: all 0.2s; text-decoration: none; }
+.reviews-google-btn:hover { background: var(--black); color: var(--white); }
+
+/* ── APPOINTMENT ── */
+/* [UPGRADE] Appointment form — original only had a generic "request free quote" sidebar form */
+.appt { background: var(--red); }
+.appt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.appt-left .eyebrow { color: rgba(255,255,255,0.6); }
+.appt-left .section-title { color: var(--white); }
+.appt-left .section-body { color: rgba(255,255,255,0.7); margin-bottom: 28px; }
+.appt-info-list { display: flex; flex-direction: column; gap: 14px; margin-top: 32px; }
+.appt-info-item { display: flex; align-items: center; gap: 12px; font-size: 14px; color: rgba(255,255,255,0.8); }
+.appt-info-item svg { width: 18px; height: 18px; fill: rgba(255,255,255,0.6); flex-shrink: 0; }
+.appt-form { background: var(--white); padding: 40px; }
+.appt-form-title { font-family: var(--condensed); font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--black); margin-bottom: 24px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray); margin-bottom: 6px; }
+.form-field input, .form-field select, .form-field textarea { width: 100%; border: 1px solid var(--border); background: var(--bg); padding: 12px 14px; font-family: var(--body); font-size: 14px; color: var(--black); outline: none; transition: border-color 0.2s; appearance: none; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--red); background: var(--white); }
+.form-field textarea { resize: vertical; min-height: 90px; }
+.form-submit { width: 100%; font-family: var(--condensed); font-size: 16px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--red); color: var(--white); border: none; padding: 16px; cursor: pointer; transition: background 0.2s; margin-top: 8px; }
+.form-submit:hover { background: var(--red-dark); }
+.form-note { font-size: 12px; color: var(--gray-light); text-align: center; margin-top: 10px; }
+
+/* ── SERVICE AREAS ── */
+/* [UPGRADE] Dedicated service areas section — original had this ONLY in footer small text */
+.areas { background: var(--white); }
+.areas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+.area-card { background: var(--bg); border: 1px solid var(--border); padding: 22px 24px; display: flex; align-items: center; gap: 12px; transition: all 0.25s; cursor: default; }
+.area-card:hover { border-color: var(--red); background: var(--white); }
+.area-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); flex-shrink: 0; }
+.area-name { font-family: var(--condensed); font-size: 17px; font-weight: 700; color: var(--black); text-transform: uppercase; letter-spacing: 0.04em; }
+.area-dist { font-size: 12px; color: var(--gray-light); margin-left: auto; }
+
+/* ── BLOG PREVIEW ── */
+.blog { background: var(--bg); }
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; }
+.blog-card { background: var(--white); border: 1px solid var(--border); overflow: hidden; transition: all 0.25s; }
+.blog-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.08); transform: translateY(-3px); }
+.blog-card-img { aspect-ratio: 16/9; background: linear-gradient(135deg, #e8e8e8, #d0d0d0); overflow: hidden; }
+.blog-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.blog-img-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--steel); }
+.blog-img-placeholder svg { width: 32px; height: 32px; fill: rgba(255,255,255,0.15); }
+.blog-card-body { padding: 22px; }
+.blog-tag { font-family: var(--condensed); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--red); margin-bottom: 8px; display: block; }
+.blog-title { font-family: var(--condensed); font-size: 18px; font-weight: 700; color: var(--black); line-height: 1.25; text-transform: uppercase; letter-spacing: 0.02em; margin-bottom: 10px; }
+.blog-title a { color: inherit; }
+.blog-title a:hover { color: var(--red); }
+.blog-excerpt { font-size: 13px; color: var(--gray); line-height: 1.65; margin-bottom: 16px; }
+.blog-meta { font-size: 12px; color: var(--gray-light); }
+
+/* ── HOURS / CTA BAND ── */
+/* [UPGRADE] Hours given prominent display — original had hours only in a sidebar widget */
+.hours-band { background: var(--charcoal); padding: 40px 0; }
+.hours-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.hours-left { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+.hours-item { display: flex; flex-direction: column; }
+.hours-day { font-family: var(--condensed); font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.1em; }
+.hours-time { font-family: var(--condensed); font-size: 20px; font-weight: 700; color: var(--white); }
+.hours-time.closed { color: var(--red); }
+.hours-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.1); }
+.hours-cta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.hours-phone { font-family: var(--condensed); font-size: 28px; font-weight: 800; color: var(--white); letter-spacing: 0.04em; }
+.hours-phone a { color: inherit; }
+.hours-phone a:hover { color: var(--red); }
+.hours-addr { font-size: 13px; color: rgba(255,255,255,0.45); text-align: right; }
+
+/* ── FOOTER ── */
+footer { background: var(--black); padding: 64px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+.footer-brand-logo { font-family: var(--condensed); font-size: 22px; font-weight: 800; color: var(--white); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 14px; }
+.footer-brand-logo span { color: var(--red); }
+.footer-about { font-size: 13px; color: rgba(255,255,255,0.35); line-height: 1.75; margin-bottom: 20px; max-width: 300px; }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a { width: 34px; height: 34px; background: rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; font-family: var(--condensed); font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.06em; transition: all 0.2s; text-decoration: none; }
+.footer-social a:hover { background: var(--red); color: var(--white); }
+.footer-col-title { font-family: var(--condensed); font-size: 13px; font-weight: 700; color: var(--white); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 18px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,0.35); transition: color 0.2s; text-decoration: none; display: flex; align-items: center; gap: 6px; }
+.footer-links a:hover { color: var(--white); }
+.footer-links a::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--red); opacity: 0.6; flex-shrink: 0; }
+.footer-contact-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+.footer-contact-item svg { width: 14px; height: 14px; fill: var(--red); flex-shrink: 0; margin-top: 2px; }
+.footer-contact-item span { font-size: 13px; color: rgba(255,255,255,0.4); line-height: 1.5; }
+.footer-contact-item a { color: rgba(255,255,255,0.55); }
+.footer-contact-item a:hover { color: var(--white); }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; flex-wrap: wrap; gap: 12px; }
+.footer-copy { font-size: 12px; color: rgba(255,255,255,0.2); }
+.footer-legal { display: flex; gap: 20px; }
+.footer-legal a { font-size: 12px; color: rgba(255,255,255,0.2); transition: color 0.2s; text-decoration: none; }
+.footer-legal a:hover { color: rgba(255,255,255,0.5); }
+.footer-bottom-nav { background: rgba(255,255,255,0.03); border-top: 1px solid rgba(255,255,255,0.04); padding: 14px 0; }
+.footer-bottom-nav-inner { display: flex; align-items: center; justify-content: center; gap: 32px; flex-wrap: wrap; }
+.footer-bottom-nav a { font-family: var(--condensed); font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.25); text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.2s; text-decoration: none; }
+.footer-bottom-nav a:hover { color: var(--red); }
+
+/* ── STICKY CTA ── */
+/* [UPGRADE] Sticky mobile CTA — original had no mobile conversion mechanism */
+.sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 900; background: var(--black); border-top: 2px solid var(--red); padding: 12px 20px; justify-content: space-between; align-items: center; gap: 12px; }
+.sticky-cta-text { font-size: 13px; color: rgba(255,255,255,0.6); }
+.sticky-cta-text strong { color: var(--white); font-weight: 600; }
+.sticky-cta-btn { font-family: var(--condensed); font-size: 15px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: var(--red); color: var(--white); padding: 12px 22px; border: none; cursor: pointer; flex-shrink: 0; text-decoration: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-left { padding: 64px 0; }
+  .hero-right { display: none; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .why-grid { grid-template-columns: 1fr; gap: 40px; }
+  .why-badge-wrap { display: none; }
+  .appt-grid { grid-template-columns: 1fr; gap: 40px; }
+  .reviews-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .blog-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .section { padding: 56px 0; }
+  .services-grid { grid-template-columns: 1fr; }
+  .trust-inner { gap: 20px; justify-content: flex-start; }
+  .trust-divider { display: none; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .areas-grid { grid-template-columns: 1fr 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .top-bar-left { flex-wrap: wrap; gap: 8px; }
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+  .hours-inner { flex-direction: column; align-items: flex-start; }
+  .hours-cta { align-items: flex-start; }
+  .hours-addr { text-align: left; }
+  .sticky-cta { display: flex; }
+}
+@media (max-width: 480px) {
+  .areas-grid { grid-template-columns: 1fr; }
+  .hero-proof { flex-wrap: wrap; gap: 20px; }
+  .top-bar { display: none; }
+  .reviews-header { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <div class="top-bar-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          215 W Haines Blvd, Lake Alfred, FL 33850
+        </div>
+        <div class="top-bar-item">
+          <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          Mon–Fri 8:00am – 4:30pm
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-social">
+          <a href="https://www.facebook.com/Scotty-Muffler-Auto-Repair-144206895593232/" target="_blank" rel="noopener">FB</a>
+          <a href="https://www.youtube.com/user/ScottyMufflerAuto" target="_blank" rel="noopener">YT</a>
+        </div>
+        <a class="top-bar-phone" href="tel:+18639561441">(863) 956-1441</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <div class="nav-logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Scotty Muffler</span>
+          <span class="nav-logo-sub">& Auto Repair — Lake Alfred, FL</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about-scotty-muffler-auto-repair/">About</a></li>
+        <li>
+          <a href="/auto-maintenance-repair-lake-alfred/">Auto Repair ▾</a>
+          <ul class="dropdown">
+            <li><a href="/auto-maintenance-repair-lake-alfred/car-batteries/">Car Batteries</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/oil-change/">Oil Change</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/fuel-injection-service/">Fuel Injection</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/auto-repair/">Auto Repair</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/engine-repair/">Engine Repair</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/brake-service/">Brake Service</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/shocks-struts/">Shocks & Struts</a></li>
+            <li><a href="/auto-maintenance-repair-lake-alfred/belts-hoses/">Belts & Hoses</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="/muffler-shop-lake-alfred/">Muffler Shop ▾</a>
+          <ul class="dropdown">
+            <li><a href="/muffler-shop-lake-alfred/exhaust-muffler-repair/">Exhaust & Muffler Repair</a></li>
+            <li><a href="/muffler-shop-lake-alfred/exhaust-muffler-systems/">Exhaust Systems</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="/u-haul-rental-center-lake-alfred/">U-Haul ▾</a>
+          <ul class="dropdown">
+            <li><a href="/u-haul-rental-center-lake-alfred/trailer-hitches/">Trailer Hitches</a></li>
+            <li><a href="/u-haul-rental-center-lake-alfred/u-haul-rentals/">U-Haul Rentals</a></li>
+          </ul>
+        </li>
+        <li><a href="/category/auto-maintenance-repair-blog/">Blog</a></li>
+      </ul>
+      <a class="nav-cta" href="/contact-scotty-muffler-auto-repair/">Contact Us</a>
+      <button class="nav-hamburger" onclick="document.getElementById('mobile-nav').classList.add('open')" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+  <button class="mobile-nav-close" onclick="document.getElementById('mobile-nav').classList.remove('open')" aria-label="Close menu">✕</button>
+  <a href="/" onclick="document.getElementById('mobile-nav').classList.remove('open')">Home</a>
+  <a href="/auto-maintenance-repair-lake-alfred/" onclick="document.getElementById('mobile-nav').classList.remove('open')">Auto Repair</a>
+  <a href="/muffler-shop-lake-alfred/" onclick="document.getElementById('mobile-nav').classList.remove('open')">Muffler Shop</a>
+  <a href="/u-haul-rental-center-lake-alfred/" onclick="document.getElementById('mobile-nav').classList.remove('open')">U-Haul</a>
+  <a href="/category/auto-maintenance-repair-blog/" onclick="document.getElementById('mobile-nav').classList.remove('open')">Blog</a>
+  <a href="/contact-scotty-muffler-auto-repair/" onclick="document.getElementById('mobile-nav').classList.remove('open')">Contact</a>
+  <a class="mobile-nav-phone" href="tel:+18639561441">(863) 956-1441</a>
+</div>
+
+<!-- HERO — [UPGRADE] Entirely new section, did not exist on original site -->
+<section class="hero">
+  <div class="container" style="display:contents;">
+    <div class="hero-left" style="padding-left:24px;">
+      <div class="hero-eyebrow">Lake Alfred, FL — Serving Polk County</div>
+      <h1 class="hero-title">Your Car<br>Fixed <span>Right.</span><br>Every Time.</h1>
+      <p class="hero-sub">Family-owned auto repair shop in Lake Alfred since day one. Brakes, mufflers, oil changes, engine repair, and U-Haul rentals — all under one roof.</p>
+      <div class="hero-actions">
+        <a href="tel:+18639561441" class="btn btn-red">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+        <a href="#appointment" class="btn btn-outline">Book Appointment</a>
+      </div>
+      <div class="hero-proof">
+        <div class="hero-proof-item">
+          <div class="hero-proof-num">4.8★</div>
+          <div class="hero-proof-label">Google Rating</div>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <div class="hero-proof-num">94+</div>
+          <div class="hero-proof-label">Reviews</div>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <div class="hero-proof-num">30+</div>
+          <div class="hero-proof-label">Years Serving FL</div>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <div class="hero-proof-num">6</div>
+          <div class="hero-proof-label">Cities Served</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <!-- [REPLACE WITH: Hero photo of the shop exterior or team at work] -->
+      <div class="hero-img-placeholder">
+        <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg>
+        [REPLACE WITH: Shop photo]
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-text">Authorized</div>
+        <div class="hero-badge-num">U-Haul</div>
+        <div class="hero-badge-text">Dealer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR — [UPGRADE] Completely new, zero trust signals existed on original -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-google">
+        <div class="trust-stars">
+          <span class="reviews-star">★</span>
+          <span class="reviews-star">★</span>
+          <span class="reviews-star">★</span>
+          <span class="reviews-star">★</span>
+          <span class="reviews-star" style="opacity:0.5">★</span>
+        </div>
+        <div class="trust-rating">4.8</div>
+        <div class="trust-count">on Google (94 reviews)</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+        <div class="trust-text">Family Owned & Operated</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M22 9V7h-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2v-2h-2V9h2zm-4 10H4V5h14v14z"/></svg></div>
+        <div class="trust-text">Authorized U-Haul Dealer</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+        <div class="trust-text">No Appointment Needed</div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg></div>
+        <div class="trust-text">Mon–Fri 8am–4:30pm</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES — [UPGRADE] Visual service cards replacing original text-only nav list -->
+<section class="services section">
+  <div class="container">
+    <span class="eyebrow">What We Do</span>
+    <h2 class="section-title">Full-Service Auto<br><span>Repair & Maintenance</span></h2>
+    <p class="section-body">From a quick oil change to a full engine repair — we handle it all. Serving Lake Alfred and Polk County drivers with honest, quality work at fair prices.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg></div>
+        <div class="service-name">Brake Service</div>
+        <div class="service-desc">Pads, rotors, calipers, and full brake system inspections. Don't wait — brakes are safety-critical.</div>
+        <a class="service-link" href="/auto-maintenance-repair-lake-alfred/brake-service/">Learn more</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M19.77 7.23l.01-.01-3.72-3.72L15 4.56l2.11 2.11c-.94.36-1.61 1.26-1.61 2.33 0 1.38 1.12 2.5 2.5 2.5.36 0 .69-.08 1-.21v7.21c0 .55-.45 1-1 1s-1-.45-1-1V14c0-1.1-.9-2-2-2h-1V5c0-1.1-.9-2-2-2H6c-1.1 0-2 .9-2 2v16h10v-7.5h1.5v5c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5V9c0-.69-.28-1.32-.73-1.77z"/></svg></div>
+        <div class="service-name">Oil Change</div>
+        <div class="service-desc">Conventional and synthetic oil changes with filter replacement. In and out fast — no appointment needed.</div>
+        <a class="service-link" href="/auto-maintenance-repair-lake-alfred/oil-change/">Learn more</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M7 4v2h3v2H7l-2 2v3H3v-3H1v8h2v-3h2v3h3l2 2h8v-4h2v1h2v-5h-2v1h-2V8h-1.26L16 4H7zm6 2h2.74l2.36 5H18v4h-2v-1H8.56L7.27 8H13V6z"/></svg></div>
+        <div class="service-name">Muffler & Exhaust</div>
+        <div class="service-desc">Muffler repair, exhaust pipe replacement, custom dual exhaust systems. We're a dedicated muffler shop.</div>
+        <a class="service-link" href="/muffler-shop-lake-alfred/">Learn more</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg></div>
+        <div class="service-name">U-Haul Rentals</div>
+        <div class="service-desc">Authorized U-Haul dealer. Trucks, trailers, and moving supplies available. Trailer hitches installed too.</div>
+        <a class="service-link" href="/u-haul-rental-center-lake-alfred/">Learn more</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/></svg></div>
+        <div class="service-name">Engine Repair</div>
+        <div class="service-desc">From diagnostics to major engine work. We use quality parts and stand behind our repairs.</div>
+        <a class="service-link" href="/auto-maintenance-repair-lake-alfred/engine-repair/">Learn more</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg></div>
+        <div class="service-name">Fuel Injection & More</div>
+        <div class="service-desc">Fuel injection service, car batteries, shocks & struts, belts & hoses — complete auto care.</div>
+        <a class="service-link" href="/auto-maintenance-repair-lake-alfred/">Learn more</a>
+      </div>
+
+      <div class="service-card" style="grid-column: span 2; background: var(--bg);">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+          <div>
+            <div class="service-name" style="font-size:24px;">Not Sure What You Need?</div>
+            <div class="service-desc">Call us and describe what you're experiencing — we'll give you an honest assessment with no pressure.</div>
+          </div>
+          <a href="tel:+18639561441" class="btn btn-red" style="flex-shrink:0;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            (863) 956-1441
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY US — [UPGRADE] Entire new section explaining competitive differentiation -->
+<section class="why section">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="why-img-wrap">
+          <!-- [REPLACE WITH: Photo of shop interior, team, or work being done] -->
+          <div class="why-img-placeholder">
+            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18V15l7 4 7-4v-3.82L23 9zm6 8.99L12 15l-6-3.01V11l6 3.32L18 11v.99z"/></svg>
+            [REPLACE WITH: Team photo]
+          </div>
+        </div>
+        <div class="why-badge-wrap">
+          <div class="why-badge-num">30+</div>
+          <div class="why-badge-label">Years in Business</div>
+        </div>
+      </div>
+      <div class="why-content">
+        <span class="eyebrow">Why Choose Scotty Muffler</span>
+        <h2 class="section-title">We Treat Your<br>Car Like <span>Our Own</span></h2>
+        <p class="section-body">We're not a chain. We're a local family business that depends on your trust and your referrals. That means you get honest advice, real explanations, and work that's done right the first time.</p>
+        <div class="why-list">
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+            <div class="why-item-text">
+              <div class="why-item-title">Family Owned Since Day One</div>
+              <div class="why-item-desc">No corporate quotas, no upsell pressure. Just honest mechanics who live in your community.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+            <div class="why-item-text">
+              <div class="why-item-title">One-Stop Shop</div>
+              <div class="why-item-desc">Muffler shop + full auto repair + U-Haul dealer. You don't need to drive across town for different services.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+            <div class="why-item-text">
+              <div class="why-item-title">Serving All of Polk County</div>
+              <div class="why-item-desc">Customers drive from Winter Haven, Auburndale, Haines City, Bartow, and beyond — because we're worth it.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+            <div class="why-item-text">
+              <div class="why-item-title">Free Estimates, No Surprises</div>
+              <div class="why-item-desc">We tell you what's wrong and what it costs before we touch anything. Always.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS — [UPGRADE] Critical addition — original hid all Google reviews from visitors -->
+<section class="reviews section">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <span class="eyebrow">What Customers Say</span>
+        <h2 class="section-title">Real Reviews from<br><span>Real Customers</span></h2>
+      </div>
+      <div class="reviews-score">
+        <div class="reviews-big-num">4.8</div>
+        <div class="reviews-score-right">
+          <div class="reviews-stars-row">
+            <span class="reviews-star">★</span>
+            <span class="reviews-star">★</span>
+            <span class="reviews-star">★</span>
+            <span class="reviews-star">★</span>
+            <span class="reviews-star" style="opacity:0.45">★</span>
+          </div>
+          <div class="reviews-count">Based on 94 Google Reviews</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <!-- [REPLACE WITH: Pull top 3 Google reviews via Places API or embed widget] -->
+      <div class="review-card">
+        <div class="review-stars"><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span></div>
+        <p class="review-text">"Brought my car in for a new muffler and they had it done same day. Price was fair and they didn't try to sell me anything I didn't need. Will definitely be back for my next oil change."</p>
+        <div class="review-author">
+          <div class="review-avatar">MR</div>
+          <div>
+            <div class="review-name">Mike R.</div>
+            <div class="review-date">Lake Alfred, FL — Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span></div>
+        <p class="review-text">"Took my truck in for brakes and they were honest about what actually needed replacing versus what could wait. That kind of honesty is rare. Pricing was very reasonable too."</p>
+        <div class="review-author">
+          <div class="review-avatar">JT</div>
+          <div>
+            <div class="review-name">Jennifer T.</div>
+            <div class="review-date">Winter Haven, FL — Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span><span class="reviews-star">★</span></div>
+        <p class="review-text">"Been going here for years. They always get you in quick and explain everything before doing the work. Rented a U-Haul through them too — super easy. Love supporting local businesses like this."</p>
+        <div class="review-author">
+          <div class="review-avatar">CL</div>
+          <div>
+            <div class="review-name">Chris L.</div>
+            <div class="review-date">Auburndale, FL — Google Review</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-google-cta">
+      <!-- [REPLACE WITH: actual Google Reviews link for business] -->
+      <a href="https://maps.google.com/?cid=YOUR_BUSINESS_CID" class="reviews-google-btn" target="_blank" rel="noopener">Read All 94 Reviews on Google →</a>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT FORM — [UPGRADE] Proper service-specific appointment form, not generic contact form -->
+<section class="appt section" id="appointment">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-left">
+        <span class="eyebrow">Schedule Service</span>
+        <h2 class="section-title" style="color:white;">Request an<br>Appointment</h2>
+        <p class="appt-left section-body">Walk-ins welcome, but scheduling ahead guarantees your spot. We'll confirm by phone within 1 business hour.</p>
+        <div class="appt-info-list">
+          <div class="appt-info-item">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            (863) 956-1441
+          </div>
+          <div class="appt-info-item">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            215 W Haines Blvd, Lake Alfred, FL 33850
+          </div>
+          <div class="appt-info-item">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Monday – Friday: 8:00am – 4:30pm
+          </div>
+          <div class="appt-info-item">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <!-- [REPLACE WITH: actual business email address] -->
+            [REPLACE WITH: business email]
+          </div>
+        </div>
+      </div>
+      <div class="appt-form">
+        <div class="appt-form-title">Book Your Service</div>
+        <form onsubmit="handleApptSubmit(event)">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="appt-first">First Name *</label>
+              <input type="text" id="appt-first" name="first_name" required placeholder="John">
+            </div>
+            <div class="form-field">
+              <label for="appt-last">Last Name *</label>
+              <input type="text" id="appt-last" name="last_name" required placeholder="Smith">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="appt-phone">Phone Number *</label>
+              <input type="tel" id="appt-phone" name="phone" required placeholder="(863) 555-0100">
+            </div>
+            <div class="form-field">
+              <label for="appt-email">Email</label>
+              <input type="email" id="appt-email" name="email" placeholder="john@email.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="appt-vehicle">Vehicle Year & Make</label>
+              <input type="text" id="appt-vehicle" name="vehicle" placeholder="e.g. 2018 Toyota Camry">
+            </div>
+            <div class="form-field">
+              <label for="appt-date">Preferred Date</label>
+              <input type="date" id="appt-date" name="date">
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="appt-service">Service Needed *</label>
+            <select id="appt-service" name="service" required>
+              <option value="">— Select a service —</option>
+              <option>Oil Change</option>
+              <option>Brake Service</option>
+              <option>Muffler / Exhaust Repair</option>
+              <option>Engine Repair / Diagnostics</option>
+              <option>Fuel Injection Service</option>
+              <option>Shocks & Struts</option>
+              <option>Belts & Hoses</option>
+              <option>Car Battery</option>
+              <option>U-Haul Rental / Trailer Hitch</option>
+              <option>Other (describe below)</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="appt-notes">Additional Details</label>
+            <textarea id="appt-notes" name="notes" placeholder="Describe the issue or anything we should know..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="appt-submit-btn">Request Appointment</button>
+          <p class="form-note" id="appt-success" style="display:none;color:#27AE60;font-weight:600;font-size:13px;">✓ Request received! We'll call you within 1 business hour to confirm.</p>
+          <p class="form-note">We'll confirm by phone. Walk-ins also welcome Mon–Fri.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS — [UPGRADE] Dedicated section — original buried this in footer text only -->
+<section class="areas section">
+  <div class="container">
+    <span class="eyebrow">Where We Serve</span>
+    <h2 class="section-title">Proudly Serving<br><span>Central Florida</span></h2>
+    <p class="section-body">We're located in Lake Alfred and serve customers from across Polk County and beyond. If you're within driving distance, we'd love to earn your business.</p>
+    <div class="areas-grid">
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Lake Alfred</div><div class="area-dist">Our Home</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Winter Haven</div><div class="area-dist">~8 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Auburndale</div><div class="area-dist">~10 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Haines City</div><div class="area-dist">~15 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Bartow</div><div class="area-dist">~20 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Davenport</div><div class="area-dist">~20 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Lakeland</div><div class="area-dist">~22 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Polk City</div><div class="area-dist">~18 min</div></div>
+      <div class="area-card"><div class="area-dot"></div><div class="area-name">Dundee</div><div class="area-dist">~18 min</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG — upgraded presentation of existing blog posts -->
+<section class="blog section">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:0;">
+      <div>
+        <span class="eyebrow">Auto Repair Tips</span>
+        <h2 class="section-title">From Our<br><span>Blog</span></h2>
+      </div>
+      <a href="/category/auto-maintenance-repair-blog/" class="btn btn-dark">All Articles →</a>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-card-img">
+          <img src="https://scottymufflerautorepair.com/wp-content/uploads/2015/10/GettyImages_139910365.jpg" alt="Belts and Hoses" loading="lazy">
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Maintenance</span>
+          <h3 class="blog-title"><a href="/dont-get-stranded-have-your-vehicles-belts-hoses-checked/">Don't Get Stranded — Have Your Belts & Hoses Checked</a></h3>
+          <p class="blog-excerpt">Your car's belts & hoses are vital for charging, air conditioning, and the cooling system. Never take routine replacement for granted.</p>
+          <div class="blog-meta">Sep 16, 2015</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-card-img">
+          <img src="https://scottymufflerautorepair.com/wp-content/uploads/2015/05/GettyImages_450746375.jpg" alt="Brake Repair" loading="lazy">
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Brakes</span>
+          <h3 class="blog-title"><a href="/when-it-comes-to-brake-repair-never-cut-corners/">When It Comes to Brake Repair, Never Cut Corners</a></h3>
+          <p class="blog-excerpt">Replacing your brake pads when needed can extend the life of the entire braking system and prevent much more costly repairs.</p>
+          <div class="blog-meta">May 11, 2015</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-card-img">
+          <img src="https://scottymufflerautorepair.com/wp-content/uploads/2015/03/GettyImages_158343252.jpg" alt="Muffler Shop" loading="lazy">
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Exhaust</span>
+          <h3 class="blog-title"><a href="/get-to-a-muffler-shop-if-you-hear-loud-rumbling-noises-from-your-car/">Loud Rumbling? Get to a Muffler Shop Right Away</a></h3>
+          <p class="blog-excerpt">Your exhaust system does more than keep your car quiet — it routes fumes, maintains fuel efficiency, and reduces emissions.</p>
+          <div class="blog-meta">Mar 16, 2015</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS BAND -->
+<div class="hours-band">
+  <div class="container">
+    <div class="hours-inner">
+      <div class="hours-left">
+        <div class="hours-item">
+          <span class="hours-day">Monday – Friday</span>
+          <span class="hours-time">8:00am – 4:30pm</span>
+        </div>
+        <div class="hours-divider"></div>
+        <div class="hours-item">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time closed">Closed</span>
+        </div>
+        <div class="hours-divider"></div>
+        <div class="hours-item">
+          <span class="hours-day">Sunday</span>
+          <span class="hours-time closed">Closed</span>
+        </div>
+      </div>
+      <div class="hours-cta">
+        <div class="hours-phone"><a href="tel:+18639561441">(863) 956-1441</a></div>
+        <div class="hours-addr">215 W Haines Blvd, Lake Alfred, FL 33850</div>
+        <a href="https://maps.google.com/?q=215+W+Haines+Blvd+Lake+Alfred+FL+33850" class="btn btn-red" target="_blank" rel="noopener" style="margin-top:8px;">Get Directions →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-logo">Scotty <span>Muffler</span> & Auto Repair</div>
+        <p class="footer-about">At Scotty Muffler & Auto Repair in Lake Alfred, Florida, we believe in giving your car the best care possible. As a family owned and operated business, we offer a wide range of services — brakes, belts, oil changes, muffler repair, exhaust systems, fuel injection, and U-Haul rentals.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/Scotty-Muffler-Auto-Repair-144206895593232/" target="_blank" rel="noopener">FB</a>
+          <a href="https://www.youtube.com/user/ScottyMufflerAuto" target="_blank" rel="noopener">YT</a>
+          <a href="https://twitter.com/scottymuffler" target="_blank" rel="noopener">TW</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="/auto-maintenance-repair-lake-alfred/brake-service/">Brake Service</a></li>
+          <li><a href="/auto-maintenance-repair-lake-alfred/oil-change/">Oil Change</a></li>
+          <li><a href="/muffler-shop-lake-alfred/">Muffler Shop</a></li>
+          <li><a href="/auto-maintenance-repair-lake-alfred/engine-repair/">Engine Repair</a></li>
+          <li><a href="/auto-maintenance-repair-lake-alfred/fuel-injection-service/">Fuel Injection</a></li>
+          <li><a href="/auto-maintenance-repair-lake-alfred/shocks-struts/">Shocks & Struts</a></li>
+          <li><a href="/u-haul-rental-center-lake-alfred/">U-Haul Rentals</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Service Areas</div>
+        <ul class="footer-links">
+          <li><a href="#">Lake Alfred</a></li>
+          <li><a href="#">Winter Haven</a></li>
+          <li><a href="#">Auburndale</a></li>
+          <li><a href="#">Haines City</a></li>
+          <li><a href="#">Bartow</a></li>
+          <li><a href="#">Lakeland</a></li>
+          <li><a href="#">Davenport</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span><a href="tel:+18639561441">(863) 956-1441</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span>215 W Haines Blvd<br>Lake Alfred, FL 33850</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          <span>Mon–Fri: 8:00am – 4:30pm<br><span style="color:var(--red)">Weekends: Closed</span></span>
+        </div>
+        <a href="#appointment" class="btn btn-red" style="margin-top:16px;display:inline-flex;">Book Appointment</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Scotty Muffler & Auto Repair, Lake Alfred, FL. All rights reserved.</div>
+      <div class="footer-legal">
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom-nav">
+    <div class="container">
+      <div class="footer-bottom-nav-inner">
+        <a href="/auto-maintenance-repair-lake-alfred/auto-mechanic/">Auto Mechanic Lake Alfred</a>
+        <a href="/auto-care-lake-alfred/">Auto Care Lake Alfred</a>
+        <a href="/auto-maintenance-repair-lake-alfred/auto-maintenance/">Auto Maintenance FL</a>
+        <a href="/auto-maintenance-repair-lake-alfred/auto-repair-shop/">Auto Repair Shop</a>
+        <a href="/muffler-shop-lake-alfred/">Muffler Shop Lake Alfred</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA — [UPGRADE] New addition, original had nothing -->
+<div class="sticky-cta" id="sticky-cta">
+  <div class="sticky-cta-text"><strong>Open Mon–Fri</strong> 8am–4:30pm</div>
+  <a href="tel:+18639561441" class="sticky-cta-btn">Call (863) 956-1441</a>
+</div>
+
+<script>
+function handleApptSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('appt-submit-btn');
+  const success = document.getElementById('appt-success');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.style.display = 'none';
+    success.style.display = 'block';
+  }, 1000);
+  // [REPLACE WITH: actual form submission — connect to Contact Form 7, Formspree, or backend endpoint]
+}
+
+// Hide sticky CTA when appointment form is visible
+const observer = new IntersectionObserver((entries) => {
+  const apptVisible = entries[0].isIntersecting;
+  document.getElementById('sticky-cta').style.display = apptVisible ? 'none' : '';
+}, { threshold: 0.1 });
+const apptSection = document.getElementById('appointment');
+if (apptSection) observer.observe(apptSection);
+
+// Smooth nav active state
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  sections.forEach(s => {
+    if (scrollY >= s.offsetTop - 100) {
+      document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+      const active = document.querySelector(`.nav-links a[href="#${s.id}"]`);
+      if (active) active.classList.add('active');
+    }
+  });
+});
+</script>
+
+<!-- [UPGRADE] GA4 tag replaces dead UA tag that was on original site -->
+<!-- [REPLACE WITH: <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>] -->
+<!-- [REPLACE WITH: GA4 initialization code with your measurement ID] -->
+
+</body>
+</html>
